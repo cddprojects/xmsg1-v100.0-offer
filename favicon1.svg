@@ -1,7 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <title>Find Aligner</title>
+  <title>Curate Line</title>
   <rect width="32" height="32" rx="8" fill="#2563eb"/>
-  <circle cx="14" cy="13.6" r="5.1" fill="none" stroke="#ffffff" stroke-width="2.4"/>
-  <path d="M11.4 13.6h5.2M14 11v5.2" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M17.7 17.3 23.2 22.8" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M15.5 10.6A5.2 5.2 0 1 0 15.5 20.2" fill="none" stroke="#ffffff" stroke-width="2.45" stroke-linecap="round"/>
+  <path d="M18.2 10.2V21.4H26" fill="none" stroke="#ffffff" stroke-width="2.45" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
