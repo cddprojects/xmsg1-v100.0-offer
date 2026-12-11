@@ -128,7 +128,7 @@
       "Note: " + (form.note.value.trim() || "None"),
       "",
       "I confirm I am a Singapore Citizen or PR, aged 25 or above, and eligible to work in Singapore.",
-      "I agree to Hourly Nook using these details to review my application and contact me."
+      "I agree to Flexlyne using these details to review my application and contact me."
     ];
 
     var payload = {
@@ -139,7 +139,7 @@
     try {
       sessionStorage.setItem("optyEnquiryV3", JSON.stringify(payload));
     } catch (err) {
-      summary.textContent = "Your browser didn’t let us save the form. Please email contact@hourlynook.com and we’ll help you from there.";
+      summary.textContent = "Your browser didn’t let us save the form. Please email contact@flexlyne.com and we’ll help you from there.";
       summary.classList.add("show");
       return;
     }
